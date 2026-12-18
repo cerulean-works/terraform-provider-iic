@@ -1,0 +1,244 @@
+{
+  "floating_ips": [
+    {
+      "id": "01656501-80df-4fc9-931f-b45aa7bcaf23",
+      "name": "",
+      "description": "",
+      "createdAt": "2026-12-11T20:20:54Z",
+      "updatedAt": "2026-12-11T20:21:06Z",
+      "project_id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+      "user_id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+      "namespace": "default",
+      "status": "ACTIVE",
+      "uuid": "1aa24fee-4a11-42a6-b284-efe30a05910e",
+      "reserved": false,
+      "device_type": "server",
+      "device_id": "7f31689e-64b7-45cc-95d8-6a3815c76298",
+      "port_id": "1f02260e-74ea-45d8-97fd-d76f92f24682",
+      "extnet_id": "0038f5d2-ec7b-4e26-8fb2-492d33fc664a",
+      "address": "192.0.2.11",
+      "project": {
+        "id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+        "name": "Example Project"
+      },
+      "user": {
+        "id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+        "name": "Jane Doe"
+      },
+      "device_name": "lb-6",
+      "status_reason": "",
+      "approvedAt": "2026-12-11T20:20:54Z",
+      "state": true
+    },
+    {
+      "id": "e95d6a3a-2628-47de-aa2a-03216660aff2",
+      "name": "",
+      "description": "",
+      "createdAt": "2026-12-11T20:20:48Z",
+      "updatedAt": "2026-12-11T20:21:06Z",
+      "project_id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+      "user_id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+      "namespace": "default",
+      "status": "ACTIVE",
+      "uuid": "7b59ab1a-9319-4116-b393-0f0851868adf",
+      "reserved": false,
+      "device_type": "server",
+      "device_id": "5f331b60-d671-489b-b14b-c06de3d1ed62",
+      "port_id": "78af2be1-55ce-4241-8505-1effa1b70940",
+      "extnet_id": "0038f5d2-ec7b-4e26-8fb2-492d33fc664a",
+      "address": "192.0.2.188",
+      "project": {
+        "id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+        "name": "Example Project"
+      },
+      "user": {
+        "id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+        "name": "Jane Doe"
+      },
+      "device_name": "lb-4",
+      "status_reason": "",
+      "approvedAt": "2026-12-11T20:20:48Z",
+      "state": true
+    },
+    {
+      "id": "141729dd-8910-43d0-b5ff-0ec852eec95b",
+      "name": "",
+      "description": "",
+      "createdAt": "2026-12-11T20:20:45Z",
+      "updatedAt": "2026-12-11T20:20:51Z",
+      "project_id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+      "user_id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+      "namespace": "default",
+      "status": "ACTIVE",
+      "uuid": "b40f97bc-4138-4ba7-871e-0ac5b6828736",
+      "reserved": false,
+      "device_type": "server",
+      "device_id": "b3223e7c-ed86-4b13-985d-82b93368f802",
+      "port_id": "196dcea9-6d90-420a-b422-93259348054e",
+      "extnet_id": "0038f5d2-ec7b-4e26-8fb2-492d33fc664a",
+      "address": "192.0.2.187",
+      "project": {
+        "id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+        "name": "Example Project"
+      },
+      "user": {
+        "id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+        "name": "Jane Doe"
+      },
+      "device_name": "lb-3",
+      "status_reason": "",
+      "approvedAt": "2026-12-11T20:20:45Z",
+      "state": true
+    },
+    {
+      "id": "c49c94b1-8fd5-4a49-ba2d-bef605f6f4c6",
+      "name": "",
+      "description": "",
+      "createdAt": "2026-12-01T06:08:38Z",
+      "updatedAt": "2026-12-01T06:08:46Z",
+      "project_id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+      "user_id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+      "namespace": "default",
+      "status": "ACTIVE",
+      "uuid": "515bfdf4-157e-4ba4-9f80-f93f74443a8f",
+      "reserved": false,
+      "device_type": "server",
+      "device_id": "2ffd39f4-839b-4baf-a586-5d0da3a45df2",
+      "port_id": "c05903fb-555f-41ff-867b-ef4583f44631",
+      "extnet_id": "0038f5d2-ec7b-4e26-8fb2-492d33fc664a",
+      "address": "192.0.2.222",
+      "project": {
+        "id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+        "name": "Example Project"
+      },
+      "user": {
+        "id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+        "name": "Jane Doe"
+      },
+      "device_name": "lb-1",
+      "status_reason": "",
+      "approvedAt": "2026-12-01T06:08:38Z",
+      "state": true
+    },
+    {
+      "id": "56d37b95-6a90-4fcf-9083-fd1e6b2c42e9",
+      "name": "",
+      "description": "",
+      "createdAt": "2026-09-14T15:31:55Z",
+      "updatedAt": "2026-11-05T14:14:55Z",
+      "project_id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+      "user_id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+      "namespace": "default",
+      "status": "ACTIVE",
+      "uuid": "d64df400-5ce9-47da-82e7-80e266dcd9e6",
+      "reserved": true,
+      "device_type": "server",
+      "device_id": "00a57c5d-7bcf-4219-bd90-c97ea895d4c1",
+      "port_id": "673aac05-ec5b-46d4-a1ae-7c0929fdd10b",
+      "extnet_id": "0038f5d2-ec7b-4e26-8fb2-492d33fc664a",
+      "address": "198.51.100.164",
+      "project": {
+        "id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+        "name": "Example Project"
+      },
+      "user": {
+        "id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+        "name": "Jane Doe"
+      },
+      "device_name": "prod-app",
+      "status_reason": "",
+      "approvedAt": "2026-09-14T15:31:55Z",
+      "state": true
+    },
+    {
+      "id": "3c7d8776-1c4f-4c77-b7da-1a271fce9148",
+      "name": "",
+      "description": "",
+      "createdAt": "2026-12-01T06:09:03Z",
+      "updatedAt": "2026-12-01T06:09:14Z",
+      "project_id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+      "user_id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+      "namespace": "default",
+      "status": "ACTIVE",
+      "uuid": "ffc84110-97eb-4abd-8c30-013798ad07c9",
+      "reserved": false,
+      "device_type": "server",
+      "device_id": "432eb21a-b950-41a7-b917-1bda5361a0a1",
+      "port_id": "2f7429a4-d6d3-45ba-bcf0-357ef76fc179",
+      "extnet_id": "0038f5d2-ec7b-4e26-8fb2-492d33fc664a",
+      "address": "192.0.2.218",
+      "project": {
+        "id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+        "name": "Example Project"
+      },
+      "user": {
+        "id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+        "name": "Jane Doe"
+      },
+      "device_name": "lb-2",
+      "status_reason": "",
+      "approvedAt": "2026-12-01T06:09:03Z",
+      "state": true
+    },
+    {
+      "id": "55d2ecef-7b81-4782-bdc2-6623144e31e7",
+      "name": "",
+      "description": "",
+      "createdAt": "2026-12-12T21:36:45Z",
+      "updatedAt": "2026-12-12T21:36:52Z",
+      "project_id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+      "user_id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+      "namespace": "default",
+      "status": "ACTIVE",
+      "uuid": "5b87b60a-fe03-4e85-9783-e4aa605dbd53",
+      "reserved": false,
+      "device_type": "server",
+      "device_id": "d7b2f69f-c1f7-4585-be52-2e7511c24cdd",
+      "port_id": "e3dbf114-6e49-4cd5-b41c-f4dc37060f41",
+      "extnet_id": "0038f5d2-ec7b-4e26-8fb2-492d33fc664a",
+      "address": "192.0.2.219",
+      "project": {
+        "id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+        "name": "Example Project"
+      },
+      "user": {
+        "id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+        "name": "Jane Doe"
+      },
+      "device_name": "staging-site",
+      "status_reason": "",
+      "approvedAt": "2026-12-12T21:36:45Z",
+      "state": true
+    },
+    {
+      "id": "73b94310-8970-4917-a786-2cf05fe6c8c5",
+      "name": "",
+      "description": "",
+      "createdAt": "2026-12-11T20:20:51Z",
+      "updatedAt": "2026-12-11T20:21:06Z",
+      "project_id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+      "user_id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+      "namespace": "default",
+      "status": "ACTIVE",
+      "uuid": "eeb8e94c-20b0-4769-b543-755fa68df545",
+      "reserved": false,
+      "device_type": "server",
+      "device_id": "54682130-6562-4226-a19d-893ad2f93504",
+      "port_id": "83555443-bfd8-423b-a95f-24177991145d",
+      "extnet_id": "0038f5d2-ec7b-4e26-8fb2-492d33fc664a",
+      "address": "192.0.2.129",
+      "project": {
+        "id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+        "name": "Example Project"
+      },
+      "user": {
+        "id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+        "name": "Jane Doe"
+      },
+      "device_name": "lb-5",
+      "status_reason": "",
+      "approvedAt": "2026-12-11T20:20:51Z",
+      "state": true
+    }
+  ]
+}

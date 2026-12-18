@@ -1,0 +1,58 @@
+{
+  "nics": [
+    {
+      "id": "1f02260e-74ea-45d8-97fd-d76f92f24682",
+      "network_id": "1d7b9763-e078-4356-b98e-d39f3ea6f349",
+      "addresses": [
+        "10.0.0.230"
+      ],
+      "sg_ids": [
+        "2b4ad786-4e0e-4599-824f-9bd7843e7c34"
+      ],
+      "mac": "02:00:00:ec:74:06",
+      "network": {
+        "id": "1d7b9763-e078-4356-b98e-d39f3ea6f349",
+        "name": "prod-app"
+      },
+      "security_groups": [
+        {
+          "id": "2b4ad786-4e0e-4599-824f-9bd7843e7c34",
+          "name": "prod-app"
+        }
+      ],
+      "floating_ip": {
+        "id": "01656501-80df-4fc9-931f-b45aa7bcaf23",
+        "name": "",
+        "description": "",
+        "createdAt": "2026-12-11T20:20:54Z",
+        "updatedAt": "2026-12-11T20:21:06Z",
+        "project_id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+        "user_id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+        "namespace": "default",
+        "status": "ACTIVE",
+        "uuid": "1aa24fee-4a11-42a6-b284-efe30a05910e",
+        "reserved": false,
+        "device_type": "server",
+        "device_id": "7f31689e-64b7-45cc-95d8-6a3815c76298",
+        "port_id": "1f02260e-74ea-45d8-97fd-d76f92f24682",
+        "extnet_id": "0038f5d2-ec7b-4e26-8fb2-492d33fc664a",
+        "address": "192.0.2.11",
+        "project": {
+          "id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+          "name": "Example Project"
+        },
+        "user": {
+          "id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+          "name": "Jane Doe"
+        },
+        "device_name": "lb-6",
+        "status_reason": "",
+        "approvedAt": "2026-12-11T20:20:54Z",
+        "state": true
+      },
+      "is_provider_net": false,
+      "addr_pairs": [],
+      "port_security_enabled": true
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "networks": [
+    {
+      "id": "1d7b9763-e078-4356-b98e-d39f3ea6f349",
+      "name": "prod-app",
+      "description": "",
+      "createdAt": "2026-09-14T14:43:37Z",
+      "updatedAt": "2026-09-14T14:43:40Z",
+      "project_id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+      "user_id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+      "namespace": "default",
+      "status": "ACTIVE",
+      "is_default": false,
+      "cidr": "10.0.0.0/24",
+      "gateway": "10.0.0.254",
+      "nameservers": [
+        "1.1.1.1",
+        "8.8.8.8"
+      ],
+      "router_id": "ebd22b78-236d-46a6-a99f-db959db0c390",
+      "router": {
+        "id": "ebd22b78-236d-46a6-a99f-db959db0c390",
+        "name": "prod_bonding",
+        "description": "Auto create for network bonding",
+        "createdAt": "2026-09-14T14:43:34Z",
+        "updatedAt": "2026-09-14T14:43:34Z",
+        "project_id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+        "user_id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+        "namespace": "default",
+        "status": "ACTIVE",
+        "is_default": false,
+        "extnetwork_id": "0038f5d2-ec7b-4e26-8fb2-492d33fc664a",
+        "extnetwork": null,
+        "bonding": true,
+        "gw_addrs": [
+          "198.51.100.102"
+        ],
+        "shared": true,
+        "project": null,
+        "user": null,
+        "state": true,
+        "status_reason": ""
+      },
+      "subnet_id": "074c8777-658d-44f3-b183-5a15935bed3f",
+      "bonding": true,
+      "gw_state": false,
+      "shared": true,
+      "project": {
+        "id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+        "name": "Example Project"
+      },
+      "user": {
+        "id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+        "name": "Jane Doe"
+      },
+      "status_reason": "",
+      "qos": null
+    },
+    {
+      "id": "4fa01341-fb56-40a0-94c3-417d03b7976c",
+      "name": "app",
+      "description": "",
+      "createdAt": "2026-11-30T06:34:37Z",
+      "updatedAt": "2026-11-30T06:34:40Z",
+      "project_id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+      "user_id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+      "namespace": "default",
+      "status": "ACTIVE",
+      "is_default": false,
+      "cidr": "10.0.1.0/24",
+      "gateway": "10.0.1.254",
+      "nameservers": [
+        "1.1.1.1",
+        "8.8.8.8"
+      ],
+      "router_id": "c8ba38bf-5c03-4ad8-812a-dbcb44be67de",
+      "router": {
+        "id": "c8ba38bf-5c03-4ad8-812a-dbcb44be67de",
+        "name": "app_bonding",
+        "description": "Auto create for network bonding",
+        "createdAt": "2026-11-30T06:34:35Z",
+        "updatedAt": "2026-11-30T06:34:35Z",
+        "project_id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+        "user_id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+        "namespace": "default",
+        "status": "ACTIVE",
+        "is_default": false,
+        "extnetwork_id": "0038f5d2-ec7b-4e26-8fb2-492d33fc664a",
+        "extnetwork": null,
+        "bonding": true,
+        "gw_addrs": [
+          "192.0.2.215"
+        ],
+        "shared": true,
+        "project": null,
+        "user": null,
+        "state": true,
+        "status_reason": ""
+      },
+      "subnet_id": "5f94f267-2931-4c70-8829-37659bc766e9",
+      "bonding": true,
+      "gw_state": false,
+      "shared": true,
+      "project": {
+        "id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+        "name": "Example Project"
+      },
+      "user": {
+        "id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+        "name": "Jane Doe"
+      },
+      "status_reason": "",
+      "qos": null
+    },
+    {
+      "id": "d188db64-82da-4c9b-ab12-fc42536688bc",
+      "name": "dev",
+      "description": "",
+      "createdAt": "2026-10-10T00:39:39Z",
+      "updatedAt": "2026-10-10T00:39:43Z",
+      "project_id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+      "user_id": "f38e1772-def2-4901-9485-5db9501affbd",
+      "namespace": "default",
+      "status": "ACTIVE",
+      "is_default": false,
+      "cidr": "10.0.2.0/24",
+      "gateway": "10.0.2.254",
+      "nameservers": [
+        "1.1.1.1",
+        "8.8.8.8"
+      ],
+      "router_id": "ae0fc1f0-1112-49cd-b487-8005b2bc0933",
+      "router": {
+        "id": "ae0fc1f0-1112-49cd-b487-8005b2bc0933",
+        "name": "dev_bonding",
+        "description": "Auto create for network bonding",
+        "createdAt": "2026-10-10T00:39:36Z",
+        "updatedAt": "2026-10-10T00:39:36Z",
+        "project_id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+        "user_id": "f38e1772-def2-4901-9485-5db9501affbd",
+        "namespace": "default",
+        "status": "ACTIVE",
+        "is_default": false,
+        "extnetwork_id": "0038f5d2-ec7b-4e26-8fb2-492d33fc664a",
+        "extnetwork": null,
+        "bonding": true,
+        "gw_addrs": [
+          "198.51.100.245"
+        ],
+        "shared": true,
+        "project": null,
+        "user": null,
+        "state": true,
+        "status_reason": ""
+      },
+      "subnet_id": "3b0000b4-8f95-4d05-8a52-cb039fddd514",
+      "bonding": true,
+      "gw_state": false,
+      "shared": true,
+      "project": {
+        "id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+        "name": "Example Project"
+      },
+      "user": {
+        "id": "f38e1772-def2-4901-9485-5db9501affbd",
+        "name": "John Doe"
+      },
+      "status_reason": "",
+      "qos": null
+    }
+  ]
+}

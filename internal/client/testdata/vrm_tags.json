@@ -1,0 +1,628 @@
+{
+  "tags": [
+    {
+      "id": "1d66d928-928d-4d4d-adb5-765dd3cf258d",
+      "name": "13.1-20260101",
+      "repository": {
+        "id": "c32e7ddb-87a4-45f1-a14c-6a07c777228a",
+        "name": "example-debian",
+        "namespace": "default",
+        "operatingSystem": "linux",
+        "description": "Debian 13 amd64 | example image | SSH public key only | cloud-init",
+        "creator": {
+          "id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+          "displayName": "Jane Doe",
+          "account": "user@example.com"
+        },
+        "project": {
+          "id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+          "displayName": "Example Project"
+        },
+        "global": false
+      },
+      "referenceTarget": "826fbaa6-311e-464e-b1e3-7d5296812b15",
+      "type": "common",
+      "size": 1883570176,
+      "status": "active",
+      "extra": {
+        "diskFormat": "qcow2"
+      },
+      "createdAt": "2026-12-18T05:12:26Z",
+      "updatedAt": "2026-12-18T05:13:45Z",
+      "tagStatus": "active",
+      "global": false,
+      "firmwareType": ""
+    },
+    {
+      "id": "7433d774-6337-4007-8460-2631015a5da0",
+      "name": "20261123",
+      "repository": {
+        "id": "f53fff7d-0d0b-4973-954c-78aee36fb4c7",
+        "name": "Ubuntu 26 Backups",
+        "namespace": "default",
+        "operatingSystem": "linux",
+        "description": "",
+        "creator": {
+          "id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+          "displayName": "Jane Doe",
+          "account": "user@example.com"
+        },
+        "project": {
+          "id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+          "displayName": "Example Project"
+        },
+        "global": false
+      },
+      "referenceTarget": "7efb1ec1-7f5c-4498-a6a1-644a50851f7a",
+      "type": "increase",
+      "size": 13958643712,
+      "status": "available",
+      "extra": {
+        "defaultUser": "ubuntu",
+        "diskFormat": "raw"
+      },
+      "createdAt": "2026-11-22T17:19:27Z",
+      "updatedAt": "2026-11-22T17:19:58Z",
+      "tagStatus": "active",
+      "global": false,
+      "firmwareType": ""
+    },
+    {
+      "id": "17242d6a-9278-4a92-9fda-90b145541ccc",
+      "name": "20261123",
+      "repository": {
+        "id": "6527f398-cd49-45d5-8629-3b7d764c29e2",
+        "name": "Ubuntu 24.04 Backup",
+        "namespace": "default",
+        "operatingSystem": "linux",
+        "description": "",
+        "creator": {
+          "id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+          "displayName": "Jane Doe",
+          "account": "user@example.com"
+        },
+        "project": {
+          "id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+          "displayName": "Example Project"
+        },
+        "global": false
+      },
+      "referenceTarget": "206301b3-c690-431a-be0a-ddd90b387c57",
+      "type": "increase",
+      "size": 82678120448,
+      "status": "available",
+      "extra": {
+        "defaultUser": "ubuntu",
+        "diskFormat": "raw"
+      },
+      "createdAt": "2026-11-22T16:43:13Z",
+      "updatedAt": "2026-11-22T16:43:39Z",
+      "tagStatus": "active",
+      "global": false,
+      "firmwareType": ""
+    },
+    {
+      "id": "d2235c95-8a46-4221-b7d3-badd957db63f",
+      "name": "20261122",
+      "repository": {
+        "id": "6527f398-cd49-45d5-8629-3b7d764c29e2",
+        "name": "Ubuntu 24.04 Backup",
+        "namespace": "default",
+        "operatingSystem": "linux",
+        "description": "",
+        "creator": {
+          "id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+          "displayName": "Jane Doe",
+          "account": "user@example.com"
+        },
+        "project": {
+          "id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+          "displayName": "Example Project"
+        },
+        "global": false
+      },
+      "referenceTarget": "48a2995d-7fc4-458e-81c5-8ea985451166",
+      "type": "increase",
+      "size": 124554051584,
+      "status": "available",
+      "extra": {
+        "defaultUser": "ubuntu",
+        "diskFormat": "raw"
+      },
+      "createdAt": "2026-11-22T14:23:20Z",
+      "updatedAt": "2026-11-22T14:23:25Z",
+      "tagStatus": "active",
+      "global": false,
+      "firmwareType": ""
+    },
+    {
+      "id": "5cb7e2fb-7a0c-4e18-82bb-a70762c9c581",
+      "name": "2022",
+      "repository": {
+        "id": "80b8d211-4219-49c8-99f6-67c75e3f4460",
+        "name": "Windows",
+        "namespace": "",
+        "operatingSystem": "windows",
+        "description": "提供自備授權 (BYOL) 的Windows個體。涵蓋多樣化的應用軟體、支援大量驅動，提供優越的穩定性及執行效能。",
+        "creator": {
+          "id": "00000000-0000-0000-0000-000000000000",
+          "displayName": "admin",
+          "account": "user@example.com"
+        },
+        "project": {
+          "id": "4794a96a-2709-4472-aa21-f9467eed2936",
+          "displayName": "administrator"
+        },
+        "global": false
+      },
+      "referenceTarget": "d730fafa-9a18-47b4-9086-2f918cc1964a",
+      "type": "common",
+      "size": 33285996544,
+      "status": "active",
+      "extra": {
+        "defaultUser": "Administrator",
+        "diskFormat": "raw"
+      },
+      "createdAt": "2026-08-26T14:58:04Z",
+      "updatedAt": "2026-08-26T15:07:13Z",
+      "tagStatus": "active",
+      "global": true,
+      "firmwareType": "uefi"
+    },
+    {
+      "id": "45b0f959-c052-4852-b95d-360edc77c9bb",
+      "name": "2025",
+      "repository": {
+        "id": "80b8d211-4219-49c8-99f6-67c75e3f4460",
+        "name": "Windows",
+        "namespace": "",
+        "operatingSystem": "windows",
+        "description": "提供自備授權 (BYOL) 的Windows個體。涵蓋多樣化的應用軟體、支援大量驅動，提供優越的穩定性及執行效能。",
+        "creator": {
+          "id": "00000000-0000-0000-0000-000000000000",
+          "displayName": "admin",
+          "account": "user@example.com"
+        },
+        "project": {
+          "id": "4794a96a-2709-4472-aa21-f9467eed2936",
+          "displayName": "administrator"
+        },
+        "global": false
+      },
+      "referenceTarget": "6a326b29-26eb-4db2-979e-cb2d5c5d6c76",
+      "type": "common",
+      "size": 33285996544,
+      "status": "active",
+      "extra": {
+        "defaultUser": "Administrator",
+        "diskFormat": "raw"
+      },
+      "createdAt": "2026-08-26T14:58:04Z",
+      "updatedAt": "2026-08-26T15:07:06Z",
+      "tagStatus": "active",
+      "global": true,
+      "firmwareType": "uefi"
+    },
+    {
+      "id": "0620bbf6-0fd7-4c0f-8081-9e16c2439dca",
+      "name": "2019",
+      "repository": {
+        "id": "80b8d211-4219-49c8-99f6-67c75e3f4460",
+        "name": "Windows",
+        "namespace": "",
+        "operatingSystem": "windows",
+        "description": "提供自備授權 (BYOL) 的Windows個體。涵蓋多樣化的應用軟體、支援大量驅動，提供優越的穩定性及執行效能。",
+        "creator": {
+          "id": "00000000-0000-0000-0000-000000000000",
+          "displayName": "admin",
+          "account": "user@example.com"
+        },
+        "project": {
+          "id": "4794a96a-2709-4472-aa21-f9467eed2936",
+          "displayName": "administrator"
+        },
+        "global": false
+      },
+      "referenceTarget": "d658109f-c1d4-439e-a972-2e75e05f148b",
+      "type": "common",
+      "size": 33285996544,
+      "status": "active",
+      "extra": {
+        "defaultUser": "Administrator",
+        "diskFormat": "raw"
+      },
+      "createdAt": "2026-08-17T07:33:03Z",
+      "updatedAt": "2026-08-17T07:44:21Z",
+      "tagStatus": "active",
+      "global": true,
+      "firmwareType": "uefi"
+    },
+    {
+      "id": "5025f619-739b-4281-9cdd-c536dc643ccd",
+      "name": "10",
+      "repository": {
+        "id": "4fa7ee04-db64-4438-bd69-31ee37ed3eef",
+        "name": "Rocky",
+        "namespace": "",
+        "operatingSystem": "linux",
+        "description": "Rocky Linux為Linux發行版，由CentOS創辦人所啟動，計畫成為與RHEL商業版完全相容的開源版系統。",
+        "creator": {
+          "id": "00000000-0000-0000-0000-000000000000",
+          "displayName": "admin",
+          "account": "user@example.com"
+        },
+        "project": {
+          "id": "4794a96a-2709-4472-aa21-f9467eed2936",
+          "displayName": "administrator"
+        },
+        "global": false
+      },
+      "referenceTarget": "7cce04b0-db53-4786-bdad-691ba4892e38",
+      "type": "common",
+      "size": 2787377152,
+      "status": "active",
+      "extra": {
+        "defaultUser": "cloud-user",
+        "diskFormat": "raw"
+      },
+      "createdAt": "2026-06-11T06:04:03Z",
+      "updatedAt": "2026-07-13T08:25:06Z",
+      "tagStatus": "active",
+      "global": true,
+      "firmwareType": "uefi"
+    },
+    {
+      "id": "ebf9a926-60fd-47ee-9f15-6297c11d25c3",
+      "name": "9",
+      "repository": {
+        "id": "4fa7ee04-db64-4438-bd69-31ee37ed3eef",
+        "name": "Rocky",
+        "namespace": "",
+        "operatingSystem": "linux",
+        "description": "Rocky Linux為Linux發行版，由CentOS創辦人所啟動，計畫成為與RHEL商業版完全相容的開源版系統。",
+        "creator": {
+          "id": "00000000-0000-0000-0000-000000000000",
+          "displayName": "admin",
+          "account": "user@example.com"
+        },
+        "project": {
+          "id": "4794a96a-2709-4472-aa21-f9467eed2936",
+          "displayName": "administrator"
+        },
+        "global": false
+      },
+      "referenceTarget": "5219adf2-e876-467f-a41f-fc50a98efeaf",
+      "type": "common",
+      "size": 1921712128,
+      "status": "active",
+      "extra": {
+        "defaultUser": "cloud-user",
+        "diskFormat": "raw"
+      },
+      "createdAt": "2025-12-15T02:29:02Z",
+      "updatedAt": "2026-07-13T08:25:03Z",
+      "tagStatus": "active",
+      "global": true,
+      "firmwareType": "uefi"
+    },
+    {
+      "id": "1f22e43c-aece-4299-952c-b735a05223b8",
+      "name": "24.04",
+      "repository": {
+        "id": "663d3bd4-e59c-4e50-a31a-d855d5d62568",
+        "name": "Ubuntu",
+        "namespace": "",
+        "operatingSystem": "linux",
+        "description": "Ubuntu是一簡單、易上手的Linux作業系統，是以Debian為藍圖開發的Linux發行版。系統穩定性高，具操控力廣泛的命令列，為入門Linux系統的首選。",
+        "creator": {
+          "id": "00000000-0000-0000-0000-000000000000",
+          "displayName": "admin",
+          "account": "user@example.com"
+        },
+        "project": {
+          "id": "4794a96a-2709-4472-aa21-f9467eed2936",
+          "displayName": "administrator"
+        },
+        "global": false
+      },
+      "referenceTarget": "b63bd6d5-66e1-432e-8ce5-bb83769824ec",
+      "type": "common",
+      "size": 4355260416,
+      "status": "active",
+      "extra": {
+        "defaultUser": "ubuntu",
+        "diskFormat": "raw"
+      },
+      "createdAt": "2025-12-15T02:29:01Z",
+      "updatedAt": "2026-07-13T08:25:03Z",
+      "tagStatus": "active",
+      "global": true,
+      "firmwareType": "uefi"
+    },
+    {
+      "id": "f4ca2d54-087b-4298-90ce-39fdb86e40ef",
+      "name": "24.04-vgpu",
+      "repository": {
+        "id": "663d3bd4-e59c-4e50-a31a-d855d5d62568",
+        "name": "Ubuntu",
+        "namespace": "",
+        "operatingSystem": "linux",
+        "description": "Ubuntu是一簡單、易上手的Linux作業系統，是以Debian為藍圖開發的Linux發行版。系統穩定性高，具操控力廣泛的命令列，為入門Linux系統的首選。",
+        "creator": {
+          "id": "00000000-0000-0000-0000-000000000000",
+          "displayName": "admin",
+          "account": "user@example.com"
+        },
+        "project": {
+          "id": "4794a96a-2709-4472-aa21-f9467eed2936",
+          "displayName": "administrator"
+        },
+        "global": false
+      },
+      "referenceTarget": "f871c240-8449-4592-8e14-daa07bb8589c",
+      "type": "common",
+      "size": 7518617600,
+      "status": "active",
+      "extra": {
+        "defaultUser": "ubuntu",
+        "diskFormat": "raw",
+        "gpuType": "vgpu",
+        "vgpu": "V_H200"
+      },
+      "createdAt": "2025-12-15T02:29:01Z",
+      "updatedAt": "2026-11-04T03:57:25Z",
+      "tagStatus": "active",
+      "global": true,
+      "firmwareType": "uefi"
+    },
+    {
+      "id": "6781c833-e189-4dd2-afc9-d4977f393583",
+      "name": "22.04-vgpu",
+      "repository": {
+        "id": "663d3bd4-e59c-4e50-a31a-d855d5d62568",
+        "name": "Ubuntu",
+        "namespace": "",
+        "operatingSystem": "linux",
+        "description": "Ubuntu是一簡單、易上手的Linux作業系統，是以Debian為藍圖開發的Linux發行版。系統穩定性高，具操控力廣泛的命令列，為入門Linux系統的首選。",
+        "creator": {
+          "id": "00000000-0000-0000-0000-000000000000",
+          "displayName": "admin",
+          "account": "user@example.com"
+        },
+        "project": {
+          "id": "4794a96a-2709-4472-aa21-f9467eed2936",
+          "displayName": "administrator"
+        },
+        "global": false
+      },
+      "referenceTarget": "376da941-809d-475d-be0e-645854973124",
+      "type": "common",
+      "size": 9060810752,
+      "status": "active",
+      "extra": {
+        "defaultUser": "ubuntu",
+        "diskFormat": "raw",
+        "gpuType": "vgpu",
+        "vgpu": "V_H200"
+      },
+      "createdAt": "2025-12-15T02:29:01Z",
+      "updatedAt": "2026-11-03T06:55:50Z",
+      "tagStatus": "active",
+      "global": true,
+      "firmwareType": "uefi"
+    },
+    {
+      "id": "0171858c-22f8-4fc9-9b77-636179bcbbb7",
+      "name": "8-vgpu",
+      "repository": {
+        "id": "4fa7ee04-db64-4438-bd69-31ee37ed3eef",
+        "name": "Rocky",
+        "namespace": "",
+        "operatingSystem": "linux",
+        "description": "Rocky Linux為Linux發行版，由CentOS創辦人所啟動，計畫成為與RHEL商業版完全相容的開源版系統。",
+        "creator": {
+          "id": "00000000-0000-0000-0000-000000000000",
+          "displayName": "admin",
+          "account": "user@example.com"
+        },
+        "project": {
+          "id": "4794a96a-2709-4472-aa21-f9467eed2936",
+          "displayName": "administrator"
+        },
+        "global": false
+      },
+      "referenceTarget": "90ad9a19-e36b-434c-a4ed-e5d4b4d53070",
+      "type": "common",
+      "size": 5366218752,
+      "status": "active",
+      "extra": {
+        "defaultUser": "cloud-user",
+        "diskFormat": "raw",
+        "gpuType": "vgpu",
+        "vgpu": "V_H200"
+      },
+      "createdAt": "2025-12-15T02:29:01Z",
+      "updatedAt": "2026-11-03T06:32:59Z",
+      "tagStatus": "active",
+      "global": true,
+      "firmwareType": "uefi"
+    },
+    {
+      "id": "77037bc9-0588-455c-af94-32b5f7ead489",
+      "name": "2022-vgpu",
+      "repository": {
+        "id": "80b8d211-4219-49c8-99f6-67c75e3f4460",
+        "name": "Windows",
+        "namespace": "",
+        "operatingSystem": "windows",
+        "description": "提供自備授權 (BYOL) 的Windows個體。涵蓋多樣化的應用軟體、支援大量驅動，提供優越的穩定性及執行效能。",
+        "creator": {
+          "id": "00000000-0000-0000-0000-000000000000",
+          "displayName": "admin",
+          "account": "user@example.com"
+        },
+        "project": {
+          "id": "4794a96a-2709-4472-aa21-f9467eed2936",
+          "displayName": "administrator"
+        },
+        "global": false
+      },
+      "referenceTarget": "4f7e9fdf-6da5-4c5c-a832-b0434f65cad9",
+      "type": "common",
+      "size": 33286406144,
+      "status": "active",
+      "extra": {
+        "defaultUser": "Administrator",
+        "diskFormat": "raw",
+        "gpuType": "vgpu",
+        "vgpu": "V_H200"
+      },
+      "createdAt": "2025-12-15T02:29:01Z",
+      "updatedAt": "2026-11-03T06:33:30Z",
+      "tagStatus": "active",
+      "global": true,
+      "firmwareType": "uefi"
+    },
+    {
+      "id": "a0052cb3-f68d-42cf-864f-afc0218a51bb",
+      "name": "9-vgpu",
+      "repository": {
+        "id": "4fa7ee04-db64-4438-bd69-31ee37ed3eef",
+        "name": "Rocky",
+        "namespace": "",
+        "operatingSystem": "linux",
+        "description": "Rocky Linux為Linux發行版，由CentOS創辦人所啟動，計畫成為與RHEL商業版完全相容的開源版系統。",
+        "creator": {
+          "id": "00000000-0000-0000-0000-000000000000",
+          "displayName": "admin",
+          "account": "user@example.com"
+        },
+        "project": {
+          "id": "4794a96a-2709-4472-aa21-f9467eed2936",
+          "displayName": "administrator"
+        },
+        "global": false
+      },
+      "referenceTarget": "2e638619-3107-4520-adc1-39abc8eb27c5",
+      "type": "common",
+      "size": 5527175168,
+      "status": "active",
+      "extra": {
+        "defaultUser": "cloud-user",
+        "diskFormat": "raw",
+        "gpuType": "vgpu",
+        "vgpu": "V_H200"
+      },
+      "createdAt": "2025-12-15T02:29:01Z",
+      "updatedAt": "2026-11-03T06:33:04Z",
+      "tagStatus": "active",
+      "global": true,
+      "firmwareType": "uefi"
+    },
+    {
+      "id": "b900e9fb-5401-473a-a75b-5ec393971b4a",
+      "name": "8",
+      "repository": {
+        "id": "4fa7ee04-db64-4438-bd69-31ee37ed3eef",
+        "name": "Rocky",
+        "namespace": "",
+        "operatingSystem": "linux",
+        "description": "Rocky Linux為Linux發行版，由CentOS創辦人所啟動，計畫成為與RHEL商業版完全相容的開源版系統。",
+        "creator": {
+          "id": "00000000-0000-0000-0000-000000000000",
+          "displayName": "admin",
+          "account": "user@example.com"
+        },
+        "project": {
+          "id": "4794a96a-2709-4472-aa21-f9467eed2936",
+          "displayName": "administrator"
+        },
+        "global": false
+      },
+      "referenceTarget": "f7ad2d9a-2db9-4a1c-9533-8821255a721f",
+      "type": "common",
+      "size": 2030960640,
+      "status": "active",
+      "extra": {
+        "defaultUser": "cloud-uesr",
+        "diskFormat": "raw"
+      },
+      "createdAt": "2025-12-15T02:29:01Z",
+      "updatedAt": "2026-07-13T08:25:03Z",
+      "tagStatus": "active",
+      "global": true,
+      "firmwareType": "uefi"
+    },
+    {
+      "id": "20659c3e-09cc-443a-8a29-39d5dada9951",
+      "name": "22.04",
+      "repository": {
+        "id": "663d3bd4-e59c-4e50-a31a-d855d5d62568",
+        "name": "Ubuntu",
+        "namespace": "",
+        "operatingSystem": "linux",
+        "description": "Ubuntu是一簡單、易上手的Linux作業系統，是以Debian為藍圖開發的Linux發行版。系統穩定性高，具操控力廣泛的命令列，為入門Linux系統的首選。",
+        "creator": {
+          "id": "00000000-0000-0000-0000-000000000000",
+          "displayName": "admin",
+          "account": "user@example.com"
+        },
+        "project": {
+          "id": "4794a96a-2709-4472-aa21-f9467eed2936",
+          "displayName": "administrator"
+        },
+        "global": false
+      },
+      "referenceTarget": "d8427052-d180-4296-b4a4-f0817a5eb47e",
+      "type": "common",
+      "size": 6052249600,
+      "status": "active",
+      "extra": {
+        "defaultUser": "ubuntu",
+        "diskFormat": "raw"
+      },
+      "createdAt": "2025-12-15T02:29:01Z",
+      "updatedAt": "2026-07-13T08:25:06Z",
+      "tagStatus": "active",
+      "global": true,
+      "firmwareType": "uefi"
+    },
+    {
+      "id": "a0dd3ec2-ae28-4c5e-bbde-d5db127ce028",
+      "name": "2019-vgpu",
+      "repository": {
+        "id": "80b8d211-4219-49c8-99f6-67c75e3f4460",
+        "name": "Windows",
+        "namespace": "",
+        "operatingSystem": "windows",
+        "description": "提供自備授權 (BYOL) 的Windows個體。涵蓋多樣化的應用軟體、支援大量驅動，提供優越的穩定性及執行效能。",
+        "creator": {
+          "id": "00000000-0000-0000-0000-000000000000",
+          "displayName": "admin",
+          "account": "user@example.com"
+        },
+        "project": {
+          "id": "4794a96a-2709-4472-aa21-f9467eed2936",
+          "displayName": "administrator"
+        },
+        "global": false
+      },
+      "referenceTarget": "e96a74dc-6bb5-4170-808a-97b6bcd1cc23",
+      "type": "common",
+      "size": 33287491584,
+      "status": "active",
+      "extra": {
+        "defaultUser": "Administrator",
+        "diskFormat": "raw",
+        "gpuType": "vgpu",
+        "vgpu": "V_H200"
+      },
+      "createdAt": "2025-12-15T02:29:01Z",
+      "updatedAt": "2026-11-03T06:33:25Z",
+      "tagStatus": "active",
+      "global": true,
+      "firmwareType": "uefi"
+    }
+  ],
+  "total": 18
+}

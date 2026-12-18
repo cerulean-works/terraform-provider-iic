@@ -1,0 +1,184 @@
+{
+  "flavors": [
+    {
+      "id": "b1820794-3e63-4022-8cfe-c9303c17ba16",
+      "name": "Basic.medium",
+      "description": "",
+      "createdAt": "2025-12-15T02:22:08Z",
+      "updatedAt": "2025-12-15T02:22:08Z",
+      "public": true,
+      "vcpu": 4,
+      "memory": 16384,
+      "disk": 120,
+      "gpu": null,
+      "tags": [
+        "global"
+      ],
+      "project_ids": [],
+      "az": "default",
+      "global": true,
+      "enabled": true,
+      "opsk_name": "ai-cloud-Basic.medium-global"
+    },
+    {
+      "id": "c475edaa-a70e-478c-bb83-b9aadace8462",
+      "name": "CPU.large",
+      "description": "",
+      "createdAt": "2025-12-15T02:22:07Z",
+      "updatedAt": "2025-12-15T02:22:07Z",
+      "public": true,
+      "vcpu": 32,
+      "memory": 65536,
+      "disk": 120,
+      "gpu": null,
+      "tags": [
+        "global"
+      ],
+      "project_ids": [],
+      "az": "default",
+      "global": true,
+      "enabled": true,
+      "opsk_name": "ai-cloud-CPU.large-global"
+    },
+    {
+      "id": "70bc5a8f-0883-497c-b0cd-6ff9ae699865",
+      "name": "Memory.medium",
+      "description": "",
+      "createdAt": "2025-12-15T02:22:08Z",
+      "updatedAt": "2025-12-15T02:22:08Z",
+      "public": true,
+      "vcpu": 8,
+      "memory": 65536,
+      "disk": 120,
+      "gpu": null,
+      "tags": [
+        "global"
+      ],
+      "project_ids": [],
+      "az": "default",
+      "global": true,
+      "enabled": true,
+      "opsk_name": "ai-cloud-Memory.medium-global"
+    },
+    {
+      "id": "4b0e3598-72e6-4c97-92c0-f1efbce56653",
+      "name": "Memory.small",
+      "description": "",
+      "createdAt": "2025-12-15T02:22:07Z",
+      "updatedAt": "2025-12-15T02:22:07Z",
+      "public": true,
+      "vcpu": 4,
+      "memory": 32768,
+      "disk": 120,
+      "gpu": null,
+      "tags": [
+        "global"
+      ],
+      "project_ids": [],
+      "az": "default",
+      "global": true,
+      "enabled": true,
+      "opsk_name": "ai-cloud-Memory.small-global"
+    },
+    {
+      "id": "8ae99da1-d64c-4997-aaef-5b71434c954c",
+      "name": "CPU.small",
+      "description": "",
+      "createdAt": "2025-12-15T02:22:08Z",
+      "updatedAt": "2025-12-15T02:22:08Z",
+      "public": true,
+      "vcpu": 8,
+      "memory": 16384,
+      "disk": 120,
+      "gpu": null,
+      "tags": [
+        "global"
+      ],
+      "project_ids": [],
+      "az": "default",
+      "global": true,
+      "enabled": true,
+      "opsk_name": "ai-cloud-CPU.small-global"
+    },
+    {
+      "id": "409d0c42-3c75-41c6-b8a7-9cb316ed3804",
+      "name": "Memory.large",
+      "description": "",
+      "createdAt": "2025-12-15T02:22:08Z",
+      "updatedAt": "2025-12-15T02:22:08Z",
+      "public": true,
+      "vcpu": 16,
+      "memory": 131072,
+      "disk": 120,
+      "gpu": null,
+      "tags": [
+        "global"
+      ],
+      "project_ids": [],
+      "az": "default",
+      "global": true,
+      "enabled": true,
+      "opsk_name": "ai-cloud-Memory.large-global"
+    },
+    {
+      "id": "34571458-304b-4a18-9785-1648173c466b",
+      "name": "CPU.medium",
+      "description": "",
+      "createdAt": "2025-12-15T02:22:07Z",
+      "updatedAt": "2025-12-15T02:22:07Z",
+      "public": true,
+      "vcpu": 16,
+      "memory": 32768,
+      "disk": 120,
+      "gpu": null,
+      "tags": [
+        "global"
+      ],
+      "project_ids": [],
+      "az": "default",
+      "global": true,
+      "enabled": true,
+      "opsk_name": "ai-cloud-CPU.medium-global"
+    },
+    {
+      "id": "fb1c35a0-a52e-4130-92a1-8a58d17b3e4c",
+      "name": "Basic.small",
+      "description": "",
+      "createdAt": "2025-12-15T02:22:07Z",
+      "updatedAt": "2025-12-15T02:22:07Z",
+      "public": true,
+      "vcpu": 2,
+      "memory": 8192,
+      "disk": 120,
+      "gpu": null,
+      "tags": [
+        "global"
+      ],
+      "project_ids": [],
+      "az": "default",
+      "global": true,
+      "enabled": true,
+      "opsk_name": "ai-cloud-Basic.small-global"
+    },
+    {
+      "id": "9fec0414-92b6-4491-9301-49c577730807",
+      "name": "Basic.large",
+      "description": "",
+      "createdAt": "2025-12-15T02:22:07Z",
+      "updatedAt": "2025-12-15T02:22:07Z",
+      "public": true,
+      "vcpu": 8,
+      "memory": 32768,
+      "disk": 120,
+      "gpu": null,
+      "tags": [
+        "global"
+      ],
+      "project_ids": [],
+      "az": "default",
+      "global": true,
+      "enabled": true,
+      "opsk_name": "ai-cloud-Basic.large-global"
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "keypairs": [
+    {
+      "id": "9748915d-edd2-4e59-be92-bcae14135137",
+      "name": "deploy-key-3",
+      "description": "",
+      "createdAt": "2026-12-06T11:04:33Z",
+      "updatedAt": "2026-12-06T11:04:33Z",
+      "user_id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+      "fingerprint": "14:fc:0d:90:b2:96:38:a2:6f:3c:2d:cf:9f:ba:e2:08",
+      "public_key": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIFaWILyGNWR670lUeGvCQE4246GckuMtzPipZpAo6mh7 example-1",
+      "private_key": "",
+      "user": {
+        "id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+        "name": "Jane Doe"
+      },
+      "type": "ed25519",
+      "bits": 256
+    },
+    {
+      "id": "e5f0901f-ca9a-4918-a709-ce8a2fdd4094",
+      "name": "example-key",
+      "description": "",
+      "createdAt": "2026-12-18T05:14:16Z",
+      "updatedAt": "2026-12-18T05:14:16Z",
+      "user_id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+      "fingerprint": "be:db:89:42:a7:bb:9b:a0:fb:8f:e5:88:df:b4:16:c3",
+      "public_key": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIEHEIltFHKQhx20rmZmshsOIzYBJSEr8AXXj8zcPBiI/ example-2",
+      "private_key": "",
+      "user": {
+        "id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+        "name": "Jane Doe"
+      },
+      "type": "ed25519",
+      "bits": 256
+    },
+    {
+      "id": "a5a3ff7e-3b93-4bb0-a87b-58b8d45f8d2a",
+      "name": "deploy-key-1",
+      "description": "",
+      "createdAt": "2026-11-30T13:27:23Z",
+      "updatedAt": "2026-11-30T13:27:23Z",
+      "user_id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+      "fingerprint": "d9:1b:87:fa:a2:c0:fc:71:3f:2d:3c:84:56:fd:48:19",
+      "public_key": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIH3FQKRSF4STWb5i5yB1Cf3/jqNeD1GclFCNhYVChVl0 example-3",
+      "private_key": "",
+      "user": {
+        "id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+        "name": "Jane Doe"
+      },
+      "type": "ed25519",
+      "bits": 256
+    },
+    {
+      "id": "82319f69-cd5d-467a-924b-1e4b0f041223",
+      "name": "staging-ops",
+      "description": "",
+      "createdAt": "2026-12-12T21:31:38Z",
+      "updatedAt": "2026-12-12T21:31:38Z",
+      "user_id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+      "fingerprint": "9a:a8:06:7c:89:8c:ef:a9:fb:95:a1:d7:36:09:2f:36",
+      "public_key": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIIKntX70SJ/IYuU9hXNKUjSLPROYVDduUmTrHnHA6Pqy example-4",
+      "private_key": "",
+      "user": {
+        "id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+        "name": "Jane Doe"
+      },
+      "type": "ed25519",
+      "bits": 256
+    },
+    {
+      "id": "329dc506-96ac-4771-8976-44d7c48f1c9e",
+      "name": "deploy-key-4",
+      "description": "",
+      "createdAt": "2026-12-10T15:56:25Z",
+      "updatedAt": "2026-12-10T15:56:25Z",
+      "user_id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+      "fingerprint": "8e:d5:23:98:74:e1:be:99:c4:72:3b:e0:cd:9b:06:d7",
+      "public_key": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAv/g6tuTADElwRA7vM5eWd3weyh6T9GfETEHtkOhjZl example-5",
+      "private_key": "",
+      "user": {
+        "id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+        "name": "Jane Doe"
+      },
+      "type": "ed25519",
+      "bits": 256
+    },
+    {
+      "id": "f4733ca4-2e3f-4732-ae04-e1a79f3a1a50",
+      "name": "deploy-key-5",
+      "description": "",
+      "createdAt": "2026-12-02T18:29:39Z",
+      "updatedAt": "2026-12-02T18:29:39Z",
+      "user_id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+      "fingerprint": "84:d8:3a:5d:14:08:ea:76:e4:23:5b:39:7c:be:0f:63",
+      "public_key": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDIQZZthOk3ZFt8wHLi0cYpDS38v147BikbA1vCQ4vSU example-6",
+      "private_key": "",
+      "user": {
+        "id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+        "name": "Jane Doe"
+      },
+      "type": "ed25519",
+      "bits": 256
+    },
+    {
+      "id": "157a3d8a-a7fc-43dc-bff3-223e95f58f64",
+      "name": "laptop-key",
+      "description": "",
+      "createdAt": "2026-08-11T02:43:16Z",
+      "updatedAt": "2026-11-19T02:58:54Z",
+      "user_id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+      "fingerprint": "c3:4b:79:55:0d:35:b3:56:ab:59:38:16:26:c1:ef:1f",
+      "public_key": "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQA5eVqy9fYP+4LWkk4jXiiyCaoeLDauHpoxg9FXWk2WVDl5WrL19g/7gtaSTiNeKLIJqh4sNq4emjGD0VdaTZZUOXlasvX2D/uC1pJOI14osgmqHiw2rh6aMYPRV1pNllQ5eVqy9fYP+4LWkk4jXiiyCaoeLDauHpoxg9FXWk2WVDl5WrL19g/7gtaSTiNeKLIJqh4sNq4emjGD0VdaTZZUOXlasvX2D/uC1pJOI14osgmqHiw2rh6aMYPRV1pNllQ5eVqy9fYP+4LWkk4jXiiyCaoeLDauHpoxg9FXWk2WVDl5WrL19g/7gtaSTiNeKLIJqh4sNq4emjGD0VdaTZZU example-7",
+      "private_key": "",
+      "user": {
+        "id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+        "name": "Jane Doe"
+      },
+      "type": "rsa",
+      "bits": 2048
+    },
+    {
+      "id": "7cd3a282-b199-431a-87fb-263921780d08",
+      "name": "deploy-key-2",
+      "description": "",
+      "createdAt": "2026-12-12T21:39:08Z",
+      "updatedAt": "2026-12-12T21:39:08Z",
+      "user_id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+      "fingerprint": "6d:3c:2b:25:06:11:c4:a0:ce:12:cf:5b:58:d7:fc:6b",
+      "public_key": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIFVGjCwqF4CjXZcKnIBr5LmJQ+iMpMXTqUT/nZdPwRe3 example-8",
+      "private_key": "",
+      "user": {
+        "id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+        "name": "Jane Doe"
+      },
+      "type": "ed25519",
+      "bits": 256
+    }
+  ]
+}

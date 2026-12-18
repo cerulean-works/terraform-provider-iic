@@ -1,0 +1,364 @@
+{
+  "id": "51d6dacc-0ada-4042-ba22-c08c67c3bc3a",
+  "name": "example-cp",
+  "description": "",
+  "createdAt": "2026-12-18T05:14:19Z",
+  "updatedAt": "2026-12-18T05:14:19Z",
+  "project_id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+  "user_id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+  "namespace": "default",
+  "rules": [
+    {
+      "id": "6ddc549a-9129-436a-9a57-3dd019d3ca12",
+      "direction": "ingress",
+      "protocol": "udp",
+      "port_min": 51820,
+      "port_max": 51820,
+      "remote_cidr": "10.0.0.86/32"
+    },
+    {
+      "id": "6fc2b69f-f78e-4755-b7f0-6f7dcaa7835c",
+      "direction": "egress",
+      "protocol": "udp",
+      "port_min": 67,
+      "port_max": 68,
+      "remote_cidr": "0.0.0.0/0"
+    },
+    {
+      "id": "23373d9b-5a7c-4cde-8465-71fae374dc56",
+      "direction": "ingress",
+      "protocol": "udp",
+      "port_min": 51820,
+      "port_max": 51820,
+      "remote_cidr": "10.0.0.23/32"
+    },
+    {
+      "id": "4187c808-fc6f-4c12-8857-82dec54d894b",
+      "direction": "ingress",
+      "protocol": "tcp",
+      "port_min": 2379,
+      "port_max": 2380,
+      "remote_cidr": "10.0.0.86/32"
+    },
+    {
+      "id": "916f6681-4249-462d-b101-d7bbcab7b312",
+      "direction": "egress",
+      "protocol": "tcp",
+      "port_min": 80,
+      "port_max": 80,
+      "remote_cidr": "169.254.169.254/32"
+    },
+    {
+      "id": "0bbc4f93-bd70-4dfd-9388-fdda27979330",
+      "direction": "ingress",
+      "protocol": "tcp",
+      "port_min": 6443,
+      "port_max": 6443,
+      "remote_cidr": "10.0.0.39/32"
+    },
+    {
+      "id": "227675a1-60d1-4802-85a9-43e866addb48",
+      "direction": "ingress",
+      "protocol": "tcp",
+      "port_min": 6443,
+      "port_max": 6443,
+      "remote_cidr": "10.0.0.4/32"
+    },
+    {
+      "id": "f99f24ed-d19d-41e3-8de9-4fb185ff14a6",
+      "direction": "ingress",
+      "protocol": "tcp",
+      "port_min": 6443,
+      "port_max": 6443,
+      "remote_cidr": "10.0.0.141/32"
+    },
+    {
+      "id": "92a1b73f-e423-48b2-82c9-0af4e3d686ee",
+      "direction": "ingress",
+      "protocol": "tcp",
+      "port_min": 6443,
+      "port_max": 6443,
+      "remote_cidr": "10.0.0.231/32"
+    },
+    {
+      "id": "5c5d4244-1f96-41e9-9fc8-4e1ed020e0ed",
+      "direction": "ingress",
+      "protocol": "udp",
+      "port_min": 51820,
+      "port_max": 51820,
+      "remote_cidr": "10.0.0.4/32"
+    },
+    {
+      "id": "beff18f2-2f4a-4751-9556-3d8c6327d5f8",
+      "direction": "ingress",
+      "protocol": "tcp",
+      "port_min": 10250,
+      "port_max": 10250,
+      "remote_cidr": "10.0.0.74/32"
+    },
+    {
+      "id": "4d595cf1-8160-48c8-8388-45cb09f91490",
+      "direction": "ingress",
+      "protocol": "tcp",
+      "port_min": 6443,
+      "port_max": 6443,
+      "remote_cidr": "10.0.0.46/32"
+    },
+    {
+      "id": "49328324-e8be-4f47-9c65-c8871ca54e9d",
+      "direction": "ingress",
+      "protocol": "udp",
+      "port_min": 51820,
+      "port_max": 51820,
+      "remote_cidr": "10.0.0.93/32"
+    },
+    {
+      "id": "78312c44-37a0-4a2d-bab5-4f16fbad4d91",
+      "direction": "ingress",
+      "protocol": "tcp",
+      "port_min": 2381,
+      "port_max": 2381,
+      "remote_cidr": "10.0.0.39/32"
+    },
+    {
+      "id": "1ec97d53-6239-47f1-925b-21c39888bf18",
+      "direction": "ingress",
+      "protocol": "tcp",
+      "port_min": 10250,
+      "port_max": 10250,
+      "remote_cidr": "10.0.0.86/32"
+    },
+    {
+      "id": "3d3568a8-679a-4971-ac26-3965bbd18bd5",
+      "direction": "ingress",
+      "protocol": "tcp",
+      "port_min": 2379,
+      "port_max": 2380,
+      "remote_cidr": "10.0.0.74/32"
+    },
+    {
+      "id": "3efdb854-8060-4852-a92d-18ffe44f67ea",
+      "direction": "ingress",
+      "protocol": "udp",
+      "port_min": 51820,
+      "port_max": 51820,
+      "remote_cidr": "10.0.0.74/32"
+    },
+    {
+      "id": "802c3f40-bb51-4e81-b2b2-f0509453d3e1",
+      "direction": "ingress",
+      "protocol": "tcp",
+      "port_min": 10250,
+      "port_max": 10250,
+      "remote_cidr": "10.0.0.4/32"
+    },
+    {
+      "id": "1beea18c-7da0-42ca-ab62-171d2803933e",
+      "direction": "ingress",
+      "protocol": "tcp",
+      "port_min": 2379,
+      "port_max": 2380,
+      "remote_cidr": "10.0.0.251/32"
+    },
+    {
+      "id": "92ff0883-309c-4a58-8525-cd8584b90968",
+      "direction": "ingress",
+      "protocol": "udp",
+      "port_min": 51820,
+      "port_max": 51820,
+      "remote_cidr": "10.0.0.141/32"
+    },
+    {
+      "id": "c9ccde4c-2638-4546-9ce6-bd3159030a3f",
+      "direction": "ingress",
+      "protocol": "tcp",
+      "port_min": 9100,
+      "port_max": 9100,
+      "remote_cidr": "10.0.0.93/32"
+    },
+    {
+      "id": "6800218c-ec2e-4587-ac13-2d94136c8854",
+      "direction": "ingress",
+      "protocol": "tcp",
+      "port_min": 9100,
+      "port_max": 9100,
+      "remote_cidr": "10.0.0.56/32"
+    },
+    {
+      "id": "4cd3a10b-2017-4b70-8ba7-6060eecea851",
+      "direction": "ingress",
+      "protocol": "tcp",
+      "port_min": 2381,
+      "port_max": 2381,
+      "remote_cidr": "10.0.0.56/32"
+    },
+    {
+      "id": "33f6ee2f-5e65-4efa-a8e9-1764508c614f",
+      "direction": "ingress",
+      "protocol": "tcp",
+      "port_min": 10250,
+      "port_max": 10250,
+      "remote_cidr": "10.0.0.23/32"
+    },
+    {
+      "id": "12e55391-4ad8-4124-a283-ddcb6bbb600e",
+      "direction": "ingress",
+      "protocol": "tcp",
+      "port_min": 2381,
+      "port_max": 2381,
+      "remote_cidr": "10.0.0.93/32"
+    },
+    {
+      "id": "9fc8d00a-0fa5-43b7-b6ae-9fed3e5efb37",
+      "direction": "ingress",
+      "protocol": "tcp",
+      "port_min": 6443,
+      "port_max": 6443,
+      "remote_cidr": "10.0.0.23/32"
+    },
+    {
+      "id": "8514c0db-cdbf-412c-9c68-4b839f3e94aa",
+      "direction": "ingress",
+      "protocol": "tcp",
+      "port_min": 10250,
+      "port_max": 10250,
+      "remote_cidr": "10.0.0.141/32"
+    },
+    {
+      "id": "8fb970a0-2f23-44c5-8812-2d7b35bdb8b3",
+      "direction": "ingress",
+      "protocol": "tcp",
+      "port_min": 10250,
+      "port_max": 10250,
+      "remote_cidr": "10.0.0.93/32"
+    },
+    {
+      "id": "35a15d22-0f46-4547-8db8-efb6b6ee99e2",
+      "direction": "ingress",
+      "protocol": "tcp",
+      "port_min": 10250,
+      "port_max": 10250,
+      "remote_cidr": "10.0.0.251/32"
+    },
+    {
+      "id": "11af5817-5679-4615-b109-574af4cc16f8",
+      "direction": "ingress",
+      "protocol": "tcp",
+      "port_min": 6443,
+      "port_max": 6443,
+      "remote_cidr": "10.0.0.93/32"
+    },
+    {
+      "id": "355759ea-ceaa-4765-93e7-78f7285e572b",
+      "direction": "ingress",
+      "protocol": "tcp",
+      "port_min": 22,
+      "port_max": 22,
+      "remote_cidr": "10.0.0.178/32"
+    },
+    {
+      "id": "3fb925af-e980-43bf-9b9d-923ad8649ac0",
+      "direction": "ingress",
+      "protocol": "udp",
+      "port_min": 51820,
+      "port_max": 51820,
+      "remote_cidr": "10.0.0.251/32"
+    },
+    {
+      "id": "9e953d93-ae15-4307-a28e-60e1b4266604",
+      "direction": "ingress",
+      "protocol": "tcp",
+      "port_min": 6443,
+      "port_max": 6443,
+      "remote_cidr": "10.0.0.56/32"
+    },
+    {
+      "id": "9cdbf675-9a6f-48c2-85c5-fa83df6d2fba",
+      "direction": "ingress",
+      "protocol": "tcp",
+      "port_min": 6443,
+      "port_max": 6443,
+      "remote_cidr": "10.0.0.251/32"
+    },
+    {
+      "id": "98e4ca56-0993-4d5b-ab0e-4ce1139d09b4",
+      "direction": "ingress",
+      "protocol": "tcp",
+      "port_min": 6443,
+      "port_max": 6443,
+      "remote_cidr": "10.0.0.74/32"
+    },
+    {
+      "id": "9a075eb6-4c55-4732-b62c-505d7393615e",
+      "direction": "ingress",
+      "protocol": "tcp",
+      "port_min": 10250,
+      "port_max": 10250,
+      "remote_cidr": "10.0.0.56/32"
+    },
+    {
+      "id": "38aba1ca-3b52-49b2-8a2d-f28281b787fe",
+      "direction": "ingress",
+      "protocol": "tcp",
+      "port_min": 6443,
+      "port_max": 6443,
+      "remote_cidr": "10.0.0.178/32"
+    },
+    {
+      "id": "202bca94-21a7-4a77-99ee-ab19455cd920",
+      "direction": "ingress",
+      "protocol": "udp",
+      "port_min": 51820,
+      "port_max": 51820,
+      "remote_cidr": "10.0.0.39/32"
+    },
+    {
+      "id": "cc57c8ee-81ff-46a8-b867-30ae4d89f603",
+      "direction": "ingress",
+      "protocol": "udp",
+      "port_min": 51820,
+      "port_max": 51820,
+      "remote_cidr": "10.0.0.56/32"
+    },
+    {
+      "id": "d3fb466f-a9f9-4547-986c-fcb0537ecc32",
+      "direction": "ingress",
+      "protocol": "tcp",
+      "port_min": 10250,
+      "port_max": 10250,
+      "remote_cidr": "10.0.0.39/32"
+    },
+    {
+      "id": "289bf75b-00d8-4b08-9fa3-56188fac96ac",
+      "direction": "ingress",
+      "protocol": "tcp",
+      "port_min": 9100,
+      "port_max": 9100,
+      "remote_cidr": "10.0.0.39/32"
+    },
+    {
+      "id": "14ee80b4-c89f-40f6-9147-95f486626c66",
+      "direction": "ingress",
+      "protocol": "tcp",
+      "port_min": 6443,
+      "port_max": 6443,
+      "remote_cidr": "10.0.0.86/32"
+    },
+    {
+      "id": "dac885ba-5b9c-4f02-9c8f-db0c2f332386",
+      "direction": "egress",
+      "protocol": "any",
+      "port_min": 0,
+      "port_max": 0,
+      "remote_cidr": "0.0.0.0/0"
+    }
+  ],
+  "project": {
+    "id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+    "name": "Example Project"
+  },
+  "user": {
+    "id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+    "name": "Jane Doe"
+  }
+}

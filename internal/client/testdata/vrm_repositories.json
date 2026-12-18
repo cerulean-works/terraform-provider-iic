@@ -1,0 +1,95 @@
+{
+  "repositories": [
+    {
+      "id": "c32e7ddb-87a4-45f1-a14c-6a07c777228a",
+      "name": "example-debian",
+      "namespace": "default",
+      "operatingSystem": "linux",
+      "description": "Debian 13 amd64 | example image | SSH public key only | cloud-init",
+      "tags": [
+        {
+          "id": "1d66d928-928d-4d4d-adb5-765dd3cf258d",
+          "name": "13.1-20260101",
+          "type": "common",
+          "global": false
+        }
+      ],
+      "count": 1,
+      "creator": {
+        "id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+        "displayName": "Jane Doe",
+        "account": "user@example.com"
+      },
+      "project": {
+        "id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+        "displayName": "Example Project"
+      },
+      "createdAt": "2026-12-18T05:12:01Z",
+      "updatedAt": "2026-12-18T05:12:01Z",
+      "global": false
+    },
+    {
+      "id": "f53fff7d-0d0b-4973-954c-78aee36fb4c7",
+      "name": "Ubuntu 26 Backups",
+      "namespace": "default",
+      "operatingSystem": "linux",
+      "description": "",
+      "tags": [
+        {
+          "id": "7433d774-6337-4007-8460-2631015a5da0",
+          "name": "20261123",
+          "type": "increase",
+          "global": false
+        }
+      ],
+      "count": 1,
+      "creator": {
+        "id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+        "displayName": "Jane Doe",
+        "account": "user@example.com"
+      },
+      "project": {
+        "id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+        "displayName": "Example Project"
+      },
+      "createdAt": "2026-11-22T17:19:18Z",
+      "updatedAt": "2026-11-22T17:19:18Z",
+      "global": false
+    },
+    {
+      "id": "6527f398-cd49-45d5-8629-3b7d764c29e2",
+      "name": "Ubuntu 24.04 Backup",
+      "namespace": "default",
+      "operatingSystem": "linux",
+      "description": "",
+      "tags": [
+        {
+          "id": "d2235c95-8a46-4221-b7d3-badd957db63f",
+          "name": "20261122",
+          "type": "increase",
+          "global": false
+        },
+        {
+          "id": "17242d6a-9278-4a92-9fda-90b145541ccc",
+          "name": "20261123",
+          "type": "increase",
+          "global": false
+        }
+      ],
+      "count": 2,
+      "creator": {
+        "id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+        "displayName": "Jane Doe",
+        "account": "user@example.com"
+      },
+      "project": {
+        "id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+        "displayName": "Example Project"
+      },
+      "createdAt": "2026-11-22T14:23:19Z",
+      "updatedAt": "2026-11-22T14:23:19Z",
+      "global": false
+    }
+  ],
+  "total": 3
+}

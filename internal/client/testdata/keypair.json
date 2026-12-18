@@ -1,0 +1,17 @@
+{
+  "id": "e5f0901f-ca9a-4918-a709-ce8a2fdd4094",
+  "name": "example-key",
+  "description": "",
+  "createdAt": "2026-12-18T05:14:16Z",
+  "updatedAt": "2026-12-18T05:14:16Z",
+  "user_id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+  "fingerprint": "be:db:89:42:a7:bb:9b:a0:fb:8f:e5:88:df:b4:16:c3",
+  "public_key": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIEHEIltFHKQhx20rmZmshsOIzYBJSEr8AXXj8zcPBiI/ example-2",
+  "private_key": "",
+  "user": {
+    "id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+    "name": "Jane Doe"
+  },
+  "type": "ed25519",
+  "bits": 256
+}

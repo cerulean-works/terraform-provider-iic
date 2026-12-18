@@ -1,0 +1,30 @@
+{
+  "id": "f755f605-7546-448e-974e-abfa0cb213dd",
+  "name": "example-recon-fip",
+  "description": "recon",
+  "createdAt": "2026-12-18T21:44:03Z",
+  "updatedAt": "2026-12-18T21:44:04Z",
+  "project_id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+  "user_id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+  "namespace": "default",
+  "status": "DOWN",
+  "uuid": "60636e75-604d-478f-b903-179b0048952f",
+  "reserved": true,
+  "device_type": "",
+  "device_id": "",
+  "port_id": "",
+  "extnet_id": "0038f5d2-ec7b-4e26-8fb2-492d33fc664a",
+  "address": "192.0.2.52",
+  "project": {
+    "id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+    "name": "Example Project"
+  },
+  "user": {
+    "id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+    "name": "Jane Doe"
+  },
+  "device_name": "",
+  "status_reason": "",
+  "approvedAt": "2026-12-18T21:44:03Z",
+  "state": true
+}

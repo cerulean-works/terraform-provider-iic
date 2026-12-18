@@ -1,0 +1,64 @@
+{
+  "id": "98f7df43-0a34-4b2d-8a92-535f6b174e05",
+  "name": "example-recon",
+  "description": "recon",
+  "createdAt": "2026-12-18T21:45:03Z",
+  "updatedAt": "2026-12-18T21:45:06Z",
+  "project_id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+  "user_id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+  "namespace": "default",
+  "status": "BUILD",
+  "uuid": "5e5aa580-5382-4682-bc89-a268f0e0f91d",
+  "image_id": "1d66d928-928d-4d4d-adb5-765dd3cf258d",
+  "flavor_id": "fb1c35a0-a52e-4130-92a1-8a58d17b3e4c",
+  "flavor": {
+    "id": "fb1c35a0-a52e-4130-92a1-8a58d17b3e4c",
+    "name": "Basic.small"
+  },
+  "keypair_id": "e5f0901f-ca9a-4918-a709-ce8a2fdd4094",
+  "keypair": {
+    "id": "e5f0901f-ca9a-4918-a709-ce8a2fdd4094",
+    "name": "example-key"
+  },
+  "private_ips": [],
+  "public_ips": [],
+  "boot_script": "",
+  "root_disk_size": 120,
+  "root_disk_id": "",
+  "az": "default",
+  "project": {
+    "id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+    "name": "Example Project"
+  },
+  "user": {
+    "id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+    "name": "Jane Doe"
+  },
+  "image": null,
+  "status_reason": "",
+  "approvedAt": "2026-12-18T21:45:03Z",
+  "flavor_detail": {
+    "id": "fb1c35a0-a52e-4130-92a1-8a58d17b3e4c",
+    "name": "Basic.small",
+    "description": "",
+    "createdAt": "2025-12-15T02:22:07Z",
+    "updatedAt": "2025-12-15T02:22:07Z",
+    "public": true,
+    "vcpu": 2,
+    "memory": 8192,
+    "disk": 120,
+    "gpu": null,
+    "tags": [],
+    "project_ids": [],
+    "az": "default",
+    "global": true,
+    "enabled": true,
+    "opsk_name": "ai-cloud-Basic.small-global"
+  },
+  "metadatas": {
+    "flavor_gpu": "false",
+    "operating_system": "linux",
+    "vrm_image_name": "example-debian:13.1-20260101"
+  },
+  "system_volume_type": "SSD"
+}

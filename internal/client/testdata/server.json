@@ -1,0 +1,71 @@
+{
+  "id": "8e90006e-dcb6-428e-b781-67643368439f",
+  "name": "example-cp1",
+  "description": "",
+  "createdAt": "2026-12-18T15:55:42Z",
+  "updatedAt": "2026-12-18T15:57:38Z",
+  "project_id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+  "user_id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+  "namespace": "default",
+  "status": "ACTIVE",
+  "uuid": "ddfefba8-37f6-471b-a382-1a5268829690",
+  "image_id": "1d66d928-928d-4d4d-adb5-765dd3cf258d",
+  "flavor_id": "b1820794-3e63-4022-8cfe-c9303c17ba16",
+  "flavor": {
+    "id": "b1820794-3e63-4022-8cfe-c9303c17ba16",
+    "name": "Basic.medium"
+  },
+  "keypair_id": "e5f0901f-ca9a-4918-a709-ce8a2fdd4094",
+  "keypair": {
+    "id": "e5f0901f-ca9a-4918-a709-ce8a2fdd4094",
+    "name": "example-key"
+  },
+  "private_ips": [
+    "10.0.0.86"
+  ],
+  "public_ips": [],
+  "boot_script": "IyEvYmluL2Jhc2gKZWNobyBmaXh0dXJlCg==",
+  "root_disk_size": 120,
+  "root_disk_id": "58adca07-8129-4eb5-bb8e-8745d77d1e8f",
+  "az": "default",
+  "project": {
+    "id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+    "name": "Example Project"
+  },
+  "user": {
+    "id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+    "name": "Jane Doe"
+  },
+  "image": {
+    "tag_id": "1d66d928-928d-4d4d-adb5-765dd3cf258d",
+    "tag_name": "13.1-20260101",
+    "repository_id": "c32e7ddb-87a4-45f1-a14c-6a07c777228a",
+    "repository_name": "example-debian"
+  },
+  "status_reason": "",
+  "approvedAt": "2026-12-18T15:55:42Z",
+  "flavor_detail": {
+    "id": "b1820794-3e63-4022-8cfe-c9303c17ba16",
+    "name": "Basic.medium",
+    "description": "",
+    "createdAt": "2025-12-15T02:22:08Z",
+    "updatedAt": "2025-12-15T02:22:08Z",
+    "public": true,
+    "vcpu": 4,
+    "memory": 16384,
+    "disk": 120,
+    "gpu": null,
+    "tags": [],
+    "project_ids": [],
+    "az": "default",
+    "global": true,
+    "enabled": true,
+    "opsk_name": "ai-cloud-Basic.medium-global"
+  },
+  "metadatas": {
+    "flavor_gpu": "false",
+    "operating_system": "linux",
+    "vrm_image_name": "example-debian:13.1-20260101"
+  },
+  "system_volume_type": "SSD"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "1d66d928-928d-4d4d-adb5-765dd3cf258d",
+  "name": "13.1-20260101",
+  "repository": {
+    "id": "c32e7ddb-87a4-45f1-a14c-6a07c777228a",
+    "name": "example-debian",
+    "namespace": "default",
+    "operatingSystem": "linux",
+    "description": "Debian 13 amd64 | example image | SSH public key only | cloud-init",
+    "creator": {
+      "id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+      "displayName": "Jane Doe",
+      "account": "user@example.com"
+    },
+    "project": {
+      "id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+      "displayName": "Example Project"
+    },
+    "global": false
+  },
+  "referenceTarget": "826fbaa6-311e-464e-b1e3-7d5296812b15",
+  "type": "common",
+  "size": 1883570176,
+  "status": "active",
+  "extra": {
+    "diskFormat": "qcow2"
+  },
+  "createdAt": "2026-12-18T05:12:26Z",
+  "updatedAt": "2026-12-18T05:13:45Z",
+  "tagStatus": "active",
+  "global": false,
+  "firmwareType": ""
+}

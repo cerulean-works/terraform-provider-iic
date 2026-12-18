@@ -1,0 +1,60 @@
+# Unit tests only: they run against the in-process fake API and never reach
+# the real IIC API, so no credentials are needed.
+name: Test
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version-file: go.mod
+          cache: true
+
+      # The unit tests drive the tofu binary through terraform-plugin-testing,
+      # and `make docs` uses it to export the provider schema.
+      - uses: opentofu/setup-opentofu@a1320f892987e89d278cc92dc5adc984fb93aca4 # v2.0.2
+        with:
+          tofu_wrapper: false
+
+      - name: Build
+        run: go build ./...
+
+      - name: Vet
+        run: go vet ./...
+
+      - name: gofmt
+        run: |
+          unformatted=$(gofmt -l .)
+          if [ -n "$unformatted" ]; then
+            echo "These files need gofmt:"
+            echo "$unformatted"
+            exit 1
+          fi
+
+      - name: Unit tests
+        run: go test ./...
+        env:
+          CGO_ENABLED: "0"
+
+      - name: Docs are up to date
+        run: |
+          make docs
+          if [ -n "$(git status --porcelain -- docs)" ]; then
+            echo "docs/ is out of date; run 'make docs' and commit the result:"
+            git status --porcelain -- docs
+            git diff -- docs
+            exit 1
+          fi

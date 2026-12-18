@@ -1,0 +1,32 @@
+{
+  "disks": [
+    {
+      "system": true,
+      "volume_id": "cffa29a3-688b-49d3-a7e3-f65ed9799d17",
+      "device": "/dev/vda",
+      "volume": null
+    },
+    {
+      "system": false,
+      "volume_id": "8ae3e7f8-6f59-4640-b51b-b0a0813387ab",
+      "device": "/dev/vdb",
+      "volume": {
+        "id": "8ae3e7f8-6f59-4640-b51b-b0a0813387ab",
+        "name": "example-db1-pg",
+        "description": "",
+        "createdAt": "2026-12-18T05:16:37Z",
+        "updatedAt": "2026-12-18T16:07:59Z",
+        "project_id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+        "user_id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+        "namespace": "default",
+        "status": "in-use",
+        "type": "SSD",
+        "size": 1056,
+        "attachments": [],
+        "project": null,
+        "user": null,
+        "status_reason": ""
+      }
+    }
+  ]
+}

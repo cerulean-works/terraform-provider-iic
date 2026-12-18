@@ -1,0 +1,36 @@
+{
+  "id": "11a3f7b9-59d9-4a49-b769-9344d46a5f94",
+  "name": "example-recon-sg",
+  "description": "recon",
+  "createdAt": "2026-12-18T21:43:18Z",
+  "updatedAt": "2026-12-18T21:43:18Z",
+  "project_id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+  "user_id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+  "namespace": "default",
+  "rules": [
+    {
+      "id": "5f948367-3633-4761-b045-8c1e8defc183",
+      "direction": "egress",
+      "protocol": "tcp",
+      "port_min": 80,
+      "port_max": 80,
+      "remote_cidr": "169.254.169.254/32"
+    },
+    {
+      "id": "6cfaadeb-d877-4048-97b9-70cf68f3b20c",
+      "direction": "egress",
+      "protocol": "udp",
+      "port_min": 67,
+      "port_max": 68,
+      "remote_cidr": "0.0.0.0/0"
+    }
+  ],
+  "project": {
+    "id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+    "name": "Example Project"
+  },
+  "user": {
+    "id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+    "name": "Jane Doe"
+  }
+}

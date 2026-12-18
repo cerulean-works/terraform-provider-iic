@@ -1,0 +1,156 @@
+{
+  "security_groups": [
+    {
+      "id": "2b4ad786-4e0e-4599-824f-9bd7843e7c34",
+      "name": "prod-app",
+      "description": "",
+      "createdAt": "2026-09-14T14:44:51Z",
+      "updatedAt": "2026-09-14T14:44:51Z",
+      "project_id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+      "user_id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+      "namespace": "default",
+      "rules": [],
+      "project": {
+        "id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+        "name": "Example Project"
+      },
+      "user": {
+        "id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+        "name": "Jane Doe"
+      }
+    },
+    {
+      "id": "4a2c7eda-9fac-4a27-9b85-6b34a8ecabca",
+      "name": "app",
+      "description": "Shared group",
+      "createdAt": "2026-11-30T06:35:06Z",
+      "updatedAt": "2026-11-30T06:35:06Z",
+      "project_id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+      "user_id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+      "namespace": "default",
+      "rules": [],
+      "project": {
+        "id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+        "name": "Example Project"
+      },
+      "user": {
+        "id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+        "name": "Jane Doe"
+      }
+    },
+    {
+      "id": "0dab2388-b3ec-4582-9973-16a7a759599c",
+      "name": "example-db",
+      "description": "",
+      "createdAt": "2026-12-18T05:16:36Z",
+      "updatedAt": "2026-12-18T05:16:36Z",
+      "project_id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+      "user_id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+      "namespace": "default",
+      "rules": [],
+      "project": {
+        "id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+        "name": "Example Project"
+      },
+      "user": {
+        "id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+        "name": "Jane Doe"
+      }
+    },
+    {
+      "id": "e88efe15-d4b6-4922-ace6-6d905dc0c041",
+      "name": "staging-site",
+      "description": "Staging test site",
+      "createdAt": "2026-12-12T21:35:17Z",
+      "updatedAt": "2026-12-12T21:35:17Z",
+      "project_id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+      "user_id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+      "namespace": "default",
+      "rules": [],
+      "project": {
+        "id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+        "name": "Example Project"
+      },
+      "user": {
+        "id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+        "name": "Jane Doe"
+      }
+    },
+    {
+      "id": "86dab268-09a6-4501-ba3b-dcfd5e821115",
+      "name": "development",
+      "description": "",
+      "createdAt": "2026-11-23T04:54:39Z",
+      "updatedAt": "2026-11-23T04:54:39Z",
+      "project_id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+      "user_id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+      "namespace": "default",
+      "rules": [],
+      "project": {
+        "id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+        "name": "Example Project"
+      },
+      "user": {
+        "id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+        "name": "Jane Doe"
+      }
+    },
+    {
+      "id": "51d6dacc-0ada-4042-ba22-c08c67c3bc3a",
+      "name": "example-cp",
+      "description": "",
+      "createdAt": "2026-12-18T05:14:19Z",
+      "updatedAt": "2026-12-18T05:14:19Z",
+      "project_id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+      "user_id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+      "namespace": "default",
+      "rules": [],
+      "project": {
+        "id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+        "name": "Example Project"
+      },
+      "user": {
+        "id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+        "name": "Jane Doe"
+      }
+    },
+    {
+      "id": "0c217ac7-fd1b-45a5-b070-e5321f2a6c54",
+      "name": "sandbox",
+      "description": "",
+      "createdAt": "2026-10-10T00:38:00Z",
+      "updatedAt": "2026-10-10T00:38:00Z",
+      "project_id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+      "user_id": "f38e1772-def2-4901-9485-5db9501affbd",
+      "namespace": "default",
+      "rules": [],
+      "project": {
+        "id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+        "name": "Example Project"
+      },
+      "user": {
+        "id": "f38e1772-def2-4901-9485-5db9501affbd",
+        "name": "John Doe"
+      }
+    },
+    {
+      "id": "5962c00e-4b8f-4d87-bced-d09492fa300a",
+      "name": "example-wk",
+      "description": "",
+      "createdAt": "2026-12-18T05:16:34Z",
+      "updatedAt": "2026-12-18T05:16:34Z",
+      "project_id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+      "user_id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+      "namespace": "default",
+      "rules": [],
+      "project": {
+        "id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+        "name": "Example Project"
+      },
+      "user": {
+        "id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+        "name": "Jane Doe"
+      }
+    }
+  ]
+}

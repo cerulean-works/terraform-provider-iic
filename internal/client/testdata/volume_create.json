@@ -1,0 +1,17 @@
+{
+  "id": "43dde546-058e-400b-975b-1d021cf75915",
+  "name": "example-probe",
+  "description": "probe",
+  "createdAt": "0001-01-01T00:00:00Z",
+  "updatedAt": "0001-01-01T00:00:00Z",
+  "project_id": "fb616eb4-1266-462d-85d9-fd6597f08c46",
+  "user_id": "7e2ab9f1-fb76-4ba1-be8f-ae83e8ff0bf9",
+  "namespace": "default",
+  "status": "creating",
+  "type": "SSD",
+  "size": 1,
+  "attachments": [],
+  "project": null,
+  "user": null,
+  "status_reason": ""
+}

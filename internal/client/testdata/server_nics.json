@@ -1,0 +1,29 @@
+{
+  "nics": [
+    {
+      "id": "d7a346a6-bf82-4cb2-a053-bec24cef013d",
+      "network_id": "1d7b9763-e078-4356-b98e-d39f3ea6f349",
+      "addresses": [
+        "10.0.0.86"
+      ],
+      "sg_ids": [
+        "51d6dacc-0ada-4042-ba22-c08c67c3bc3a"
+      ],
+      "mac": "02:00:00:be:b9:1a",
+      "network": {
+        "id": "1d7b9763-e078-4356-b98e-d39f3ea6f349",
+        "name": "prod-app"
+      },
+      "security_groups": [
+        {
+          "id": "51d6dacc-0ada-4042-ba22-c08c67c3bc3a",
+          "name": "example-cp"
+        }
+      ],
+      "floating_ip": null,
+      "is_provider_net": false,
+      "addr_pairs": [],
+      "port_security_enabled": true
+    }
+  ]
+}
