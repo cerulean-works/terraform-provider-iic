@@ -110,8 +110,13 @@ func (r *serverResource) Schema(ctx context.Context, _ resource.SchemaRequest, r
 				Description: "Administrative password (plain text; the provider base64-encodes it). Write-only: the API never " +
 					"returns it, so the configured value is kept in state and changes are not detected. Changing it replaces the server.",
 			},
-			"status":         schema.StringAttribute{Computed: true, Description: "Server status, e.g. ACTIVE or SHUTOFF.", PlanModifiers: keep},
-			"private_ip":     schema.StringAttribute{Computed: true, Description: "Private IP of the NIC.", PlanModifiers: keep},
+			"status": schema.StringAttribute{Computed: true, Description: "Server status, e.g. ACTIVE or SHUTOFF.", PlanModifiers: keep},
+			"private_ip": schema.StringAttribute{
+				Computed: true,
+				Description: "Private IP of the NIC, as reported by the API. Known at plan time when fixed_ip is set " +
+					"(also when the server is replaced); otherwise known after apply.",
+				PlanModifiers: []planmodifier.String{stringplanmodifier.UseStateForUnknown(), privateIPFromFixedIP{}},
+			},
 			"nic_id":         schema.StringAttribute{Computed: true, Description: "ID of the NIC (port).", PlanModifiers: keep},
 			"mac":            schema.StringAttribute{Computed: true, Description: "MAC address of the NIC.", PlanModifiers: keep},
 			"root_disk_id":   schema.StringAttribute{Computed: true, Description: "ID of the root (system) disk.", PlanModifiers: keep},
@@ -121,6 +126,42 @@ func (r *serverResource) Schema(ctx context.Context, _ resource.SchemaRequest, r
 			"timeouts": timeouts.Block(ctx, timeouts.Opts{Create: true, Update: true, Delete: true}),
 		},
 	}
+}
+
+// privateIPFromFixedIP plans private_ip as fixed_ip when a new server is
+// planned (create or replacement) with fixed_ip set: the API assigns exactly
+// that address, so dependents (e.g. security group rules built from
+// private_ip) need not see an unknown value and be replaced too.
+//
+// It is an attribute plan modifier rather than part of ModifyPlan so that it
+// sits next to UseStateForUnknown in the schema, runs after it (in-place
+// updates keep the state value) and is listed in the attribute's plan
+// modifiers. It only fills an unknown value and reads fixed_ip from the
+// configuration, so it never adds a diff and leaves private_ip unknown when
+// fixed_ip is unset (the network picks the address). Create and Read still
+// set private_ip from the API's answer: if the API ever ignores fixed_ip,
+// OpenTofu reports an inconsistent result after apply instead of storing the
+// wrong address.
+type privateIPFromFixedIP struct{}
+
+func (privateIPFromFixedIP) Description(context.Context) string {
+	return "When the value is unknown and fixed_ip is set, plans fixed_ip."
+}
+
+func (m privateIPFromFixedIP) MarkdownDescription(ctx context.Context) string {
+	return m.Description(ctx)
+}
+
+func (privateIPFromFixedIP) PlanModifyString(ctx context.Context, req planmodifier.StringRequest, resp *planmodifier.StringResponse) {
+	if !req.PlanValue.IsUnknown() {
+		return
+	}
+	var fixed types.String
+	resp.Diagnostics.Append(req.Config.GetAttribute(ctx, path.Root("fixed_ip"), &fixed)...)
+	if fixed.IsNull() || fixed.IsUnknown() || fixed.ValueString() == "" {
+		return
+	}
+	resp.PlanValue = fixed
 }
 
 func (r *serverResource) Configure(_ context.Context, req resource.ConfigureRequest, resp *resource.ConfigureResponse) {

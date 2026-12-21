@@ -23,6 +23,9 @@ type netFake struct {
 	mu   sync.Mutex
 	nics map[string]map[string]any // server ID -> its single NIC
 	seq  int
+	// ignoreFixedIP makes server create assign the next address even when
+	// fixed_ip is requested, to test that a mismatch is reported.
+	ignoreFixedIP bool
 }
 
 const (
@@ -92,7 +95,7 @@ func (f *netFake) installServers(t *testing.T) {
 		}
 		nicIn := nicsIn[0].(map[string]any)
 		ip := fmt.Sprintf("10.0.0.%d", 100+n)
-		if v, ok := nicIn["fixed_ip"].(string); ok && v != "" {
+		if v, ok := nicIn["fixed_ip"].(string); ok && v != "" && !f.ignoreFixedIP {
 			ip = v
 		}
 		f.mu.Lock()
