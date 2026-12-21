@@ -84,7 +84,7 @@ output "private_ip" {
 - `id` (String) Server ID.
 - `mac` (String) MAC address of the NIC.
 - `nic_id` (String) ID of the NIC (port).
-- `private_ip` (String) Private IP of the NIC.
+- `private_ip` (String) Private IP of the NIC, as reported by the API. Known at plan time when fixed_ip is set (also when the server is replaced); otherwise known after apply.
 - `root_disk_id` (String) ID of the root (system) disk.
 - `root_disk_size` (Number) Root disk size in GB.
 - `status` (String) Server status, e.g. ACTIVE or SHUTOFF.
